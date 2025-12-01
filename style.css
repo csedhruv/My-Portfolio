@@ -1,0 +1,214 @@
+.navigation
+{
+
+background-color: rgb(10, 10, 10);
+overflow: hidden;
+}
+
+.navigation a
+{
+
+float: left;
+color: rgb(237, 196, 196);
+text-align: center;
+padding: 14px 16px;
+text-decoration: none;
+font-size: 17px;
+}
+
+.navigation a.active
+{
+    background-color: rgb(80, 35, 241);
+    color: white;
+}
+
+.intro-box {
+  max-width: 500px;
+  margin: 40px auto;
+  padding: 25px;
+  text-align: center;
+  background: #d8d5d5;
+  border-radius: 15px;
+  
+  
+}
+
+
+.about-title {
+    text-align: center;
+    font-size: 36px;
+    margin: 40px 0 20px;
+    font-weight: bold;
+}
+
+.about-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 30px;
+    width: 90%;
+    margin: auto;
+}
+
+
+
+.intro-box h2 { font-size: 24px; margin: 0; }
+
+.intro-box span { color: #4c5fd7; font-weight: bold; }
+
+.quote { font-style: italic; color: #555; margin-top: 8px; }
+
+.about-title {
+    text-align: center;
+    font-size: 36px;
+    margin: 40px 0 20px;
+    font-weight: bold;
+}
+
+.about-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 30px;
+    width: 90%;
+    margin: auto;
+}
+
+.skill-title {
+    text-align: center;
+    font-size: 36px;
+    margin: 40px 0 20px;
+    font-weight: bold;
+}
+
+.skill-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 30px;
+    width: 90%;
+    margin: auto;
+}
+
+.skills-box {
+    display: flex;
+    flex-wrap: wrap;       
+    justify-content: center;
+    gap: 20px;            
+    padding: 20px;
+}
+
+.skill {
+    background: #222;
+    color: white;
+    padding: 15px 20px;
+    border-radius: 10px;
+    text-align: center;
+}
+
+.skill img {
+    width: 40px;
+    display: block;
+    margin: 0 auto 10px;
+}
+
+.title {
+    text-align: center;
+    margin-top: 20px;
+}
+
+
+.projects-title {
+    text-align: center;
+    font-size: 36px;
+    margin: 40px 0 20px;
+    font-weight: bold;
+}
+
+
+.project-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 30px;
+    width: 90%;
+    margin: auto;
+}
+
+/* Individual card */
+.project-card {
+    background: #ffffff;
+    padding: 25px;
+    border-radius: 20px;
+    box-shadow: 0 4px 14px rgba(0,0,0,0.08);
+    transition: 0.2s;
+}
+
+.project-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 6px 18px rgba(0,0,0,0.12);
+}
+
+/* Text inside the card */
+.project-title {
+    font-size: 24px;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+.project-desc {
+    font-size: 16px;
+    color: #444;
+    margin-bottom: 20px;
+}
+
+/* GitHub Button */
+.btn {
+    padding: 10px 24px;
+    background: #222;
+    color: white;
+    border: none;
+    border-radius: 12px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.btn:hover {
+    background: #444;
+}
+
+.contact-section {
+    width: 50%;
+    margin: 40px auto;
+    background: #ffffff;
+    padding: 25px;
+    border-radius: 20px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+    font-family: Arial, sans-serif;
+}
+
+.contact-section h2 {
+    text-align: center;
+    font-size: 28px;
+    margin-bottom: 20px;
+}
+
+.contact-row {
+    margin: 12px 0;
+    font-size: 18px;
+    display: flex;
+    align-items: center;
+}
+
+.contact-row img {
+    width: 26px;
+    margin-right: 12px;
+}
+
+.contact-row a {
+    color: #222;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.contact-row a:hover {
+    color: #555;
+}
+
